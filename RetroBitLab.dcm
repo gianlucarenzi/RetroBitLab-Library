@@ -336,9 +336,9 @@ F https://www.lcsc.com/datasheet/C50325938.pdf
 $ENDCMP
 #
 $CMP FB1206100R100MHZ4A
-D 35mΩ ±25% 100Ω@100MHz 1206 Ferrite Beads ROHS
-K Ferrite Bead 100R 100MHz 4A 0805
-F https://lcsc.com/datasheet/lcsc_datasheet_2412191519_TDK-MPZ2012S101AT000_C15957.pdf
+D 30mΩ ±25% 100Ω@100MHz 4A 1206 Ferrite Beads ROHS
+K Ferrite Bead 100R 100MHz 4A 1206
+F https://www.lcsc.com/datasheet/C3033917.pdf
 $ENDCMP
 #
 $CMP IC74HC00
