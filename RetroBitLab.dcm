@@ -586,4 +586,40 @@ D IC DAC/AUDIO 24BIT 192K 16TSSOP
 F https://www.lcsc.com/datasheet/C146242.pdf
 $ENDCMP
 #
+#
+$CMP TPS2051BDBV
+D Power distribution switch, 500mA, 2.7-5.5V, active high EN, OC open-drain flag, SOT-23-5 (DBV)
+K power switch usb current limit
+F https://www.ti.com/lit/gpn/tps2051b
+$ENDCMP
+#
+$CMP AP63205WU-7
+D 3.8-32V in, 5V 2A synchronous buck, fixed output, TSOT26
+K buck dc-dc 5v 2a
+F https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf
+$ENDCMP
+#
+$CMP USBLC6-2SC6
+D ESD protection for USB data lines, 2 channels, SOT-23-6
+K esd usb tvs
+F https://www.st.com/resource/en/datasheet/usblc6-2.pdf
+$ENDCMP
+#
+$CMP CH334F
+D WCH 4-port USB 2.0 hub controller, QFN-24, 12MHz crystal, ganged over-current and power control
+K usb hub
+F https://www.lcsc.com/datasheet/C5187527.pdf
+$ENDCMP
+#
+$CMP USB_A_AF180QT1_0
+D SHOU HAN AF180QT1.0, USB 2.0 type A receptacle, SMD right angle, LCSC C404963
+K usb connector type-a
+F https://www.lcsc.com/datasheet/C404963.pdf
+$ENDCMP
+#
+$CMP 12.000Mhz
+D 12MHz crystal, 3225 4-pad, 20pF, YXC X322512MSB4SI, LCSC C9002
+K crystal 12mhz
+$ENDCMP
+#
 #End Doc Library
